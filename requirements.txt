@@ -1,0 +1,6 @@
+speechrecognition
+sounddevice
+scipy
+openai-whisper
+pyttsx3
+google-generativeai
